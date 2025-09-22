@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technical Quiz</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .container {
+      text-align: center;
+    }
+    h1 {
+      color: #fff;
+      margin-bottom: 30px;
+    }
+    .rounds {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .round {
+      background: #fff;
+      padding: 30px 50px;
+      border-radius: 15px;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      font-size: 20px;
+      font-weight: bold;
+      transition: transform 0.2s, background 0.3s;
+    }
+    .round:hover {
+      transform: scale(1.1);
+      background: #ffdd57;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Technical Quiz</h1>
+    <div class="rounds">
+      <div class="round" onclick="goToRound('round1.html')">Round 1</div>
+      <div class="round" onclick="goToRound('round2.html')">Round 2</div>
+      <div class="round" onclick="goToRound('round3.html')">Round 3</div>
+    </div>
+  </div>
+
+  <script>
+    function goToRound(page) {
+      window.location.href = page;
+    }
+  </script>
+</body>
+</html>
